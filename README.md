@@ -15,6 +15,18 @@ I build and ship modern web applications — from UI to cloud infrastructure, CI
 
 ---
 
+## Client Work
+
+| Project | Description |
+| :--- | :--- |
+| [ela.com.np](https://ela.com.np) | Minimal, SEO-optimized storefront & order management system for Everest Le Adhikari (TanStack) |
+| [guruskul.app](https://guruskul.app) | Edtech LMS platform — digital resources for secondary education |
+| [beyondthebee.com](https://beyondthebee.com) | Landing page & order management system for an organic Nepalese honey brand |
+| [akunercleaningsydney.com](https://akunercleaningsydney.com) | Cleaning service booking system for a Sydney-based agency *(Closed)* |
+| [stsss.edu.np](https://stsss.edu.np) | School management & LMS platform for Shree Tribhuwan Shanti Secondary School |
+
+---
+
 ## Tech Stack
 
 **Frontend**
@@ -28,18 +40,6 @@ Linux · AWS (EC2, S3) · CI/CD · Netlify · Vercel
 
 **Design**
 Figma · Canva Pro · Adobe Photoshop
-
----
-
-## Projects
-
-| Project | Description |
-| :--- | :--- |
-| [ela.com.np](https://ela.com.np) | Minimal, SEO-optimized storefront & order management system for Everest Le Adhikari (TanStack) |
-| [guruskul.app](https://guruskul.app) | Edtech LMS platform — digital resources for secondary education |
-| [beyondthebee.com](https://beyondthebee.com) | Landing page & order management system for an organic Nepalese honey brand |
-| [akunercleaningsydney.com](https://akunercleaningsydney.com) | Cleaning service booking system for a Sydney-based agency *(Closed)* |
-| [stsss.edu.np](https://stsss.edu.np) | School management & LMS platform for Shree Tribhuwan Shanti Secondary School |
 
 ---
 
